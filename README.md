@@ -22,3 +22,7 @@ Participants stopped treating settlement as a list and started treating it as a 
 
 - How much of the chain can be standardized across provinces, and how much is local?
 - Where do digital tools genuinely help, and where do they add one more portal to the pile?
+
+## The product lens
+
+Treated as a product problem, settlement stops being a communications issue and becomes a journey design issue: onboarding order, dependency management and progress visibility. The framework in this repo is, in product terms, an onboarding flow for a country, tested with the people moving through it.
