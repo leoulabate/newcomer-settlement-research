@@ -1,22 +1,24 @@
 # Newcomer Settlement Research
 
-A research project on the first 90 days of settling in Canada.
+*This began as a school project and grew into ongoing research.*
 
-This began as a school project and grew into ongoing research.
+Ask a newcomer what their first three months in Canada were like and few describe a lack of information. They describe a pile: bank accounts, health cards, housing, transit, credential recognition, each with its own office, portal and queue, and no map of which one unlocks the next. This project is that map, and a study of what happens without it.
 
-## The question
-New arrivals face the same wall of tasks at once: documents, banking, housing, transit, health coverage, work. The information exists, but it is scattered across agencies and websites, and the order matters. Missing one step early makes the next ten harder. This project maps that journey and studies where it breaks.
+## Central finding
 
-## What I did
-- Mapped the settlement journey end to end from lived experience and interviews with newcomers in Toronto
-- Identified the dependency chain between tasks: which steps unlock which, and where a single missing document stalls everything downstream
-- Designed and tested a sequenced First 90 Days framework that orders the tasks the way they actually unlock each other
-- Ran the framework in workshop settings with newcomer groups and refined it from their questions
+Most settlement failure is sequencing failure. The facts are usually available. They arrive in the wrong order, from disconnected sources, at the moment they are hardest to act on. A document requested in week six was obtainable in week one, but nothing told the newcomer it would be needed, so the job application, the lease and the benefits claim all wait on it at once.
 
-## What I found
-- The biggest failures are sequencing failures, not information failures: people usually have the facts, in the wrong order
-- Plain language beats volume: a short checklist in the right order outperforms long guides
-- Trust travels through community: newcomers act on information from people who have done it before them
+## Method
 
-## Status
-Ongoing research. The framework continues to be tested and refined with newcomer communities.
+- Journey mapping of the first 90 days, built from lived experience and interviews with newcomers in Toronto
+- Dependency analysis: for each core task, what it requires, what it unlocks, and where a single missing input stalls the chain
+- A sequenced framework that orders tasks by dependency rather than by institution, tested in workshop settings with newcomer groups and revised against their questions
+
+## What the framework changed
+
+Participants stopped treating settlement as a list and started treating it as a chain. Questions shifted from "what do I need?" to "what do I need first?" Missed steps dropped, because the framework surfaces them while they are still cheap to fix.
+
+## Open questions
+
+- How much of the chain can be standardized across provinces, and how much is local?
+- Where do digital tools genuinely help, and where do they add one more portal to the pile?
